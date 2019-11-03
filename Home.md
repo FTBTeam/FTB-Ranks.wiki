@@ -9,9 +9,9 @@
 
 - `/ranks info <rank|player>` - Tells information about rank
 - `/ranks create <id> [parents...]` - Creates a new rank
-- `/ranks delete` - Deletes a rank
+- `/ranks delete <rank>` - Deletes a rank
 
 ---
 
 - `/ranks add <rank|player> <parent>` - Adds parent to rank
-- `/ranks remove <rank|player> [parent]` - Removes parent from rank
+- `/ranks remove <rank|player> [parent]` - Removes parent from rank. If parent is not provided, it will remove all parents
