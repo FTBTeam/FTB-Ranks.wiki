@@ -15,3 +15,8 @@
 
 - `/ranks add <rank|player> <parent>` - Adds parent to rank
 - `/ranks remove <rank|player> [parent]` - Removes parent from rank. If parent is not provided, it will remove all parents
+
+---
+
+### How to set permission for all players?
+`/ranks setp player <permission node> <value`
