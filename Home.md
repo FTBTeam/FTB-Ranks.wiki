@@ -2,8 +2,10 @@
 
 ### Command List
 
-- `/ranks set_permission <rank|player> <value>` - `setp` also works. Sets permission for rank or player
+- `/ranks set_permission <rank|player> <permission> <value>` - `setp` also works. Sets permission for rank or player
 - `/ranks get_permission <rank|player> <permission>` - `getp` also works. Tells value of a permission
+
+Example: `/ranks set_permission player command.ftbutilities.tpa false`
 
 ---
 
